@@ -2,11 +2,11 @@
 
 ## Issue #12 - Login + Persistence
 
-- Diagram Goes here
+![Issue#12](https://user-images.githubusercontent.com/89029806/203331282-84259802-82bc-43b2-b638-9a632c1f28b8.png)
 
 ## Issue #17 - File Upload
 
-- Diagram Goes here
+![Issue#17](https://user-images.githubusercontent.com/89029806/203331276-961ecbad-3407-433e-981a-e9872c3c29ac.png)
 
 # Ege Bağırsakçı
 
