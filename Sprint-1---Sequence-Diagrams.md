@@ -25,7 +25,7 @@
 
 ## Issue 15 - FAQ page
 
-- Diagram Goes here
+![cs308sequencediagram drawio](https://user-images.githubusercontent.com/105652641/203358087-49c7883b-0767-4046-86a0-6b43377d0d1f.png)
 
 # Kaan Karabacakoğlu
 
