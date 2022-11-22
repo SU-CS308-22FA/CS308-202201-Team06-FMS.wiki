@@ -23,8 +23,7 @@
 ![image](https://user-images.githubusercontent.com/105652641/203367126-74b6e9e1-d2df-45ca-94a3-734283cf5df6.png)
 
 ## Issue #15 - FAQ page
-
-![cs308sequencediagram drawio](https://user-images.githubusercontent.com/105652641/203358087-49c7883b-0767-4046-86a0-6b43377d0d1f.png)
+![image](https://user-images.githubusercontent.com/105652641/203367611-6ea5ee23-c82b-4587-857c-06cc26d4fed3.png)
 
 # Kaan Karabacakoğlu
 
