@@ -19,10 +19,10 @@
 ![Issue#26](https://user-images.githubusercontent.com/72747256/203331731-be25e11c-d5d2-4f65-abe7-33c53c147c06.png)
 # Yavuz Mehmet Oğuz Şimşek
 
-## Issue 14 - Admin Table
-![cs308sequencediagram drawio (1)](https://user-images.githubusercontent.com/105652641/203365588-ae62625d-d52d-42fa-97ea-6822f7edbe53.png)
+## Issue #14 - Admin Table
+![image](https://user-images.githubusercontent.com/105652641/203367126-74b6e9e1-d2df-45ca-94a3-734283cf5df6.png)
 
-## Issue 15 - FAQ page
+## Issue #15 - FAQ page
 
 ![cs308sequencediagram drawio](https://user-images.githubusercontent.com/105652641/203358087-49c7883b-0767-4046-86a0-6b43377d0d1f.png)
 
