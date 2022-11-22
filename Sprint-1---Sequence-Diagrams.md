@@ -12,12 +12,11 @@
 
 ## Issue #16 - Delete Item
 
-- Diagram Goes here
+![Issue#16](https://user-images.githubusercontent.com/72747256/203331878-308bc1c8-a576-499d-ac1d-4eb1c8e653fc.png)
 
 ## Issue #26 - Create Item
 
-- Diagram Goes here
-
+![Issue#26](https://user-images.githubusercontent.com/72747256/203331731-be25e11c-d5d2-4f65-abe7-33c53c147c06.png)
 # Yavuz Mehmet Oğuz Şimşek
 
 ## Issue 14 - Admin Table
