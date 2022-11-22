@@ -20,8 +20,7 @@
 # Yavuz Mehmet Oğuz Şimşek
 
 ## Issue 14 - Admin Table
-
-- Diagram Goes here
+![cs308sequencediagram drawio (1)](https://user-images.githubusercontent.com/105652641/203365588-ae62625d-d52d-42fa-97ea-6822f7edbe53.png)
 
 ## Issue 15 - FAQ page
 
