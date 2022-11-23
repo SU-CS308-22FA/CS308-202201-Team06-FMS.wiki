@@ -29,7 +29,7 @@
 
 ## Issue 10 - Budget Item Table
 
-- Diagram Goes here
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/83659989/203578860-506a9490-1b5c-49d1-a8c3-875511bf6c9e.png)
 
 ## Issue 11 - Budget Meter
 
