@@ -31,7 +31,7 @@ This document is a summary of the tasks e-mail. Please use it for reference purp
 - **2 functions per team member**. Write comments such as [this](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdorukkilitcioglu.com%2F2018%2F08%2F18%2Fpython-better-docstring.html&psig=AOvVaw13lIBSFPLcIeWQ3fJAEoep&ust=1670696067133000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCLD88Z-67fsCFQAAAAAdAAAAABAI). You can write either for backend or the frontend code. Just remember which 2 functions you commented for the sprint presentation.
 - For the 2 functions you pick, you also need to make **API documentation** such as [this](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html)
     - If your functions are in the frontend (JavaScript), use [documentation.js](https://documentation.js.org/)
-    - If your functions are in the backend (Python), use [sphinx](https://shunsvineyard.info/2019/09/19/use-sphinx-for-python-documentation/).
+    - If your functions are in the backend (Python), use [pycco](https://realpython.com/generating-code-documentation-with-pycco/)
 
 
 ### Create issue (bug) reports
