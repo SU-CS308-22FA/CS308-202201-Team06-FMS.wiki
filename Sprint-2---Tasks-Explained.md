@@ -1,7 +1,7 @@
 # Tasks
 This document is a summary of the tasks e-mail. Please use it for reference purposes. It will also be used to track team-wide tasks.
 
-## Team Task :heavy_check_mark: 
+## Team Task - Done 
 ### Update README
 - Title 
 - URL
